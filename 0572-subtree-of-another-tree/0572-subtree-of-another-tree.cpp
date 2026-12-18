@@ -12,7 +12,7 @@
 class Solution {
 public:
     bool isSubtree(TreeNode* root, TreeNode* subRoot) {
-        if(root == NULL || subRoot == NULL) return false;
+        if(root == NULL || subRoot == NULL) return root == subRoot;
         if(root->val == subRoot->val)
             if(isSameTree(root,subRoot)) return true;
     
