@@ -11,20 +11,19 @@
  */
 class Solution {
 public:
-    int ans = 0;
-    int diameterOfBinaryTree(TreeNode* root) {
-        height(root);
-        return ans;
-     
+    // T - O(N) * O(N) = O(N^2)
+    int diameterOfBinaryTree(TreeNode* root) {  // O(N)
+        if(root == NULL) return 0;
+
+        int left = diameterOfBinaryTree(root->left);
+        int right = diameterOfBinaryTree(root->right);
+        int current = height(root->left) + height(root->right); 
+        return max({left, right, current});
     }
 
-    int height(TreeNode* root){
-       if(root==NULL) return 0;
+    int height(TreeNode* root){ // O(N)
+        if(root == NULL) return 0;
 
-       int left = height(root->left);
-       int right = height(root->right);
-
-       ans = max(left+right,ans);
-       return max(left,right)+1;
+        return max(height(root->left),height(root->right)) + 1;
     }
 };
