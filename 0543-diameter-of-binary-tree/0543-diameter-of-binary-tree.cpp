@@ -11,14 +11,16 @@
  */
 class Solution {
 public:
+
+    // T -> constans * o(n) = o(n)
     int ans = 0;
-    int diameterOfBinaryTree(TreeNode* root) {
+    int diameterOfBinaryTree(TreeNode* root) { //constant
         height(root);
         return ans;
      
     }
 
-    int height(TreeNode* root){
+    int height(TreeNode* root){ //O(n)
        if(root==NULL) return 0;
 
        int left = height(root->left);
