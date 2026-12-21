@@ -10,15 +10,15 @@
 class Solution {
 public:
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
+        
         if(root == nullptr) return nullptr;
+        if(root->val == p->val || root->val == q->val) return root;
 
-        if(root->val == p->val || root->val == q->val ) return root;
+        TreeNode* leftlca = lowestCommonAncestor(root->left, p, q);
+        TreeNode* rightlca= lowestCommonAncestor(root->right, p,q);
 
-        TreeNode* leftLCA = lowestCommonAncestor(root->left, p, q);
-        TreeNode* rightLCA = lowestCommonAncestor(root->right, p, q);
-
-        if(leftLCA && rightLCA) return root;
-        else if(leftLCA != nullptr) return leftLCA;
-        else return rightLCA; 
+        if(leftlca && rightlca) return root;
+        else if(leftlca != nullptr) return leftlca;
+        else return rightlca;
     }
 };
