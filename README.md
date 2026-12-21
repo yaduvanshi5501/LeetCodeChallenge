@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0151-reverse-words-in-a-string) |
+| [0257-binary-tree-paths](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [1021-remove-outermost-parentheses](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/1021-remove-outermost-parentheses) |
 | [3498-reverse-degree-of-a-string](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0216-combination-sum-iii) |
+| [0257-binary-tree-paths](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -322,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaduvanshi5501/LeetCodeChallenge/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
