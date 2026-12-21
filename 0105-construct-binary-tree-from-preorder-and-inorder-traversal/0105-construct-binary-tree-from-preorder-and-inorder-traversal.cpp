@@ -11,30 +11,27 @@
  */
 class Solution {
 public:
-    // T->O(n^2)
-    int search(vector<int>& inorder, int left, int right, int val){
-        for(int i=left; i<=right; i++){
-            if(inorder[i]==val) return i;
-        }
-        return -1;
-    }
-    TreeNode* helper(vector<int>& preorder, vector<int>& inorder,int& preidx, int left, int right){
+    unordered_map<int,int>pos;
+    int preidx=0;
+
+    TreeNode* helper(vector<int>& preorder,int left, int right){
         if(left > right) return nullptr;
-        // if(preidx > preorder.size()-1) return nullptr;
 
         TreeNode* root = new TreeNode(preorder[preidx]);
 
-        int idx = search(inorder, left, right, preorder[preidx]);
-        preidx++;
+        int idx = pos[preorder[preidx++]];
 
-        root->left = helper(preorder, inorder, preidx, left, idx-1 );
-        root->right = helper(preorder, inorder, preidx, idx+1, right);
+        root->left = helper(preorder, left, idx-1 );
+        root->right = helper(preorder, idx+1, right);
 
         return root;
     }
     TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-        int preidx =0;
-        return helper(preorder, inorder, preidx, 0, inorder.size()-1);
+        int n = inorder.size();
+        pos.reserve(n);
+        for(int i=0;i<n;i++) pos[inorder[i]] = i;
+
+        return helper(preorder, 0, n-1);
 
     }
 };
